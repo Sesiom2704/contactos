@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Garcia Prieto;Adrian;;;
+FN:Adrian Garcia Prieto
+ORG:Gruas Ilicitanas
+TITLE:Departamento de Ventas
+TEL;TYPE=CELL:+34678678761
+EMAIL:agarcia@gruasilicitanas.com
+ADR;TYPE=WORK:;;Partida Altabix 289 b, Polígono 1;Elx;Alicante;03207;España
+END:VCARD
